@@ -38,28 +38,15 @@ A simple and lightweight Android application that reminds you to drink water and
 📥 Installation
 Get it from F-Droid
 
-<p align="center">
-<a href="https://f-droid.org/packages/io.github.z3r0c00l_2k.aquadroid/">
-<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" height="80" alt="Get it on F-Droid">
-</a>
-</p>
 
-Download APK
 
-Download the latest available APK from the GitHub releases page:
-
-<p align="center">
-<a href="https://github.com/z3r0c00l-2k/AquaDroid/releases">
-<img src="https://img.shields.io/badge/Download-Latest%20Release-2EA44F?style=for-the-badge&logo=github" alt="Download APK">
-</a>
-</p>
 
 Build from Source
 
 Clone the repository:
 
 bash
-git clone https://github.com/z3r0c00l-2k/AquaDroid.git
+git clone (https://github.com/rumaisahamedg/Water-Reminder.git)
 
 
 Open the project in Android Studio, sync the Gradle files, and build the application.
@@ -115,7 +102,7 @@ Android Developer | Open Source Enthusiast
 <br>
 <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/rumaisahamedg">rumaisahamedg</a>
 <br>
-<b>Username:</b> @rumaiz_029
+<b>Instagram:</b> @rumaiz_029
 </p>
 
 <p align="center">
