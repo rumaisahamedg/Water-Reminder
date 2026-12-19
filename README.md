@@ -40,20 +40,13 @@ Get it from F-Droid
 
 
 
-Download the latest available APK from the GitHub releases page:
-
-<p align="center">
-<a href="https://github.com/z3r0c00l-2k/AquaDroid/releases">
-<img src="https://img.shields.io/badge/Download-Latest%20Release-2EA44F?style=for-the-badge&logo=github" alt="Download APK">
-</a>
-</p>
 
 Build from Source
 
 Clone the repository:
 
 bash
-git clone https://github.com/z3r0c00l-2k/AquaDroid.git
+git clone (https://github.com/rumaisahamedg/Water-Reminder.git)
 
 
 Open the project in Android Studio, sync the Gradle files, and build the application.
